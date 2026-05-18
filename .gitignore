@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Knowledge base (user data, not in repo)
+knowledge-base/
+
+# Environment
+.env
+*.db
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
